@@ -1,0 +1,20 @@
+{
+  "verdict": "APPROVED",
+  "findings": [
+    {
+      "id": 1,
+      "label": "loginType backward-compatibility break",
+      "severity": "non-blocking",
+      "confidence": "confirmed",
+      "description": "The /api/auth/login endpoint now returns HTTP 400 when loginType is absent. Any non-browser client, curl script, or automated test that omits the field will break. Document the new required field in the API README or add a server-side comment, and update any existing tests that call this endpoint."
+    },
+    {
+      "id": 2,
+      "label": "STUDENT_PORTAL_URL redirect",
+      "severity": "non-blocking",
+      "confidence": "possible",
+      "description": "When REACT_APP_STUDENT_PORTAL_URL is set to a non-empty value, a successful student login triggers window.location.href, bypassing React Router. A misconfigured URL sends the student to the wrong location with no in-app error. Consider validating the URL at startup or logging a warning when the env var is set."
+    }
+  ],
+  "reviewDoc": "d:\\faculty-dashboard\\.agents\\tasks\\review.md"
+}
