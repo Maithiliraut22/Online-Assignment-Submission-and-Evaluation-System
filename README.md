@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Faculty Dashboard – Online Assignment Submission & Evaluation System
 
 MERN (MongoDB, Express, React, Node) faculty module. It sits beside your student dashboard; the **username decides which dashboard opens**.
@@ -115,3 +116,7 @@ Sample students `STU2301` to `STU2308`, password `Student@123`. Faculty `FAC1001
 | PUT | `/api/submissions/:id/marks` | faculty | Override marks `{marks, remark}` |
 | POST | `/api/submissions/:id/reevaluate` | faculty | Run the AI again |
 | POST | `/api/submissions/evaluate-pending?task=ID` | faculty | Grade everything not yet graded |
+=======
+# Online-Assignment-Submission-and-Evaluation-System
+MERN Stack project for online assignment submission and evaluation
+>>>>>>> origin/main
